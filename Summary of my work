@@ -1,0 +1,16 @@
+Summary of My Data Cleaning and Exploratory Data Analysis
+I began the project by importing pandas, numpy, matplotlib, and seaborn. I loaded the training dataset, which contains 3,146 rows and 13 columns. Initial checks confirmed that my dataset has zero missing values and no duplicate records. To make the data ready for time-series analysis, I converted the deathdate column from a string object to a proper datetime format. I also cleaned up the location column by removing extra whitespace.
+
+To dive deeper into the data during my EDA stage, I engineered several useful features. I grouped the continuous age variable into five clear life stages, extracted the year, month, day, and day of the week from the death dates, and calculated a temp_swing column representing the daily temperature range.
+
+Through my exploratory analysis, I uncovered several valuable insights:
+
+Demographics and Zones: Infant and toddler age groups (0 to 4 years old) are highly vulnerable, with 83.6% of their recorded deaths classified as climate-sensitive. This proportion decreases steadily as age increases, reaching a low of 29.6% among the elderly. Females have a slightly higher climate-sensitive death rate at 67.2% compared to males at 63.2%. When looking at regions, rural areas experience a slightly higher rate of climate-sensitive deaths (65.7%) compared to peri-urban areas (64.1%).
+
+Weather Variables: Interestingly, the overall averages for temperature, daily temperature swings, and rainfall did not differ drastically when comparing climate-sensitive days to non-climate-sensitive days.
+
+Seasonality and Trends: Plotting monthly patterns revealed clear seasonality. Climate-sensitive deaths peak in May and June, drop off in the succeeding months, and spike again in November. Looking at the yearly trends, climate-sensitive deaths peaked significantly in 2009, generally declined over the next decade, showed a brief rise in 2021, and fell again in 2022.
+
+Geographic Distribution: I plotted the coordinates of these events using latitude and longitude scatterplots to observe regional clustering. I also identified the top specific locations with the highest number of climate-sensitive deaths, with Kasokoso North in Iganga and locations in Mbale City emerging as major hotspots.
+
+Finally, I saved my modified, cleaned, and enriched dataset to a new file named cleaned_climate_data.csv, leaving me in a perfect position to begin any modeling or advanced analysis.
